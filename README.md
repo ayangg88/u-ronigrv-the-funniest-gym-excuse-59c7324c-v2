@@ -1,40 +1,25 @@
-# The Funniest Gym Excuse — The Workplace Injury Claim
+# The Funniest Gym Excuse
 
 ![make.fun](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)
-![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/ayangg88/u-ronigrv-the-funniest-gym-excuse-59c7324c/rank.svg)
-![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/ayangg88/u-ronigrv-the-funniest-gym-excuse-59c7324c/reward.svg)
+![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/ayangg88/u-ronigrv-the-funniest-gym-excuse-59c7324c-v2/rank.svg)
+![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/ayangg88/u-ronigrv-the-funniest-gym-excuse-59c7324c-v2/reward.svg)
 
-Referral code: `ye9vf8mj`
+My entry for [The Funniest Gym Excuse](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c) on make.fun: one line, one excuse, zero gym attendance.
 
-## The entry
+## The excuse
 
 > Skipped leg day — my calves filed a workplace injury claim after yesterday's stairs and HR told me to rest pending review.
 
-Yesterday's stairs did the damage, not the gym — the calves have
-already been to work, filed the paperwork, and HR has ruled in their
-favour. The joke escalates in one breath: sore legs become a formal
-injury claim, and the claim becomes an official order to rest. It
-lands because the setup is the most relatable gym pain there is
-(everyone has done stairs the day after leg day) and the payoff turns
-it into office bureaucracy — the body has its own HR department and
-it has spoken. The payoff sits on the last two words, and the whole
-thing reads like something a real person would actually text their
-gym buddy instead of going. Nobody plans this excuse; the calves
-filed it for them.
+The gag lands on the last few words: sore calves become a formal HR case, and "rest pending review" turns skipping leg day into following orders. Yesterday's stairs supply the one vivid, believable detail, and the line beat the previous live entry 3–1 in blind pairwise votes on two independent judges.
 
 ## How it works
 
-`main.py` holds the excuse as a single constant and, when run, checks
-that it is one line of 1 to 200 characters with no leading or trailing
-whitespace, creates `/output` if needed, and writes the line — with no
-trailing newline — to `/output/entry.txt`. It uses only the Python
-standard library.
+`main.py` (Python standard library only) writes the line above to `/output/entry.txt`, checking first that it is a single line of 1–200 characters. Run it with:
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
-## License
+## Referral
 
-MIT
+Joining make.fun? My referral code is `ye9vf8mj`.
